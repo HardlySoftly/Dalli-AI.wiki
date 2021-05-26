@@ -8,7 +8,7 @@ Total games are usually a multiple of 16, as this is the number of possible fact
 
 | AI Name | Open Palms | Theta Passage |
 | ------- | ---------- | ------------- |
-| Dilli | 44-0-4 = 92% | 16-0-0 = 100% |
+| Dilli | 44-0-4 = 92% |  |
 | RNG Standard | 46-0-2 = 96% | 4-0-12 = 25% |
 | Rush | 48-0-0 = 100% | 16-0-0 = 100% |
 | Sorian Rush | 48-0-0 = 100% | 16-0-0 = 100% |
